@@ -1,0 +1,34 @@
+# 忽略临时文件
+[Tt]emp/
+[Ll]ibrary/
+[Ll]ogs/
+[Uu]serSettings/
+
+# 忽略编译文件
+[Bb]uild/
+[Bb]uilds/
+[Oo]bj/
+
+# 忽略 IDE 配置文件
+.vs/
+.idea/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+
+# 忽略操作系统文件
+.DS_Store
+Thumbs.db
+
+# 忽略大文件
+*.apk
+*.exe
+*.unitypackage
+
+# 保留 Assets 和 ProjectSettings
+!Assets/
+!ProjectSettings/
+!Packages/
